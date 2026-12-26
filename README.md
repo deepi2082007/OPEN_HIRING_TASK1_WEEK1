@@ -25,3 +25,4 @@ This repository contains five Python programs developed as part of the Week 1 Pr
 
 ## Learning Outcome
 Learned basic Python programming, loop concepts, conditional statements and GitHub repository management.
+ 
