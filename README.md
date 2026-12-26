@@ -4,11 +4,11 @@
 This repository contains five Python programs developed as part of the Week 1 Project-Based Learning activities.
 
 ## Programs
-1. Student Mark Calculation and Grade System
-2. Electricity Bill Calculator
-3. Number Analysis Program
-4. Shopping Bill and Discount Calculator
-5. Employee Salary Calculation
+1. ATM Simulation.
+2.Electricity Bill Calculator.
+3.Employee Salary Calculation.
+4.Prime Numbers Between 1 and N.
+5.Strong Number Checker.
 
 ## Concepts Learned
 - Python Variables
